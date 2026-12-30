@@ -1,0 +1,9 @@
+{
+	"name": "my-portfolio",
+	"main": "./.cloudflare/dist/bundle/index.js",
+	"compatibility_date": "2026-12-17",
+	"assets": {
+		"directory": "./.cloudflare/dist/assets",
+		"binding": "ASSETS"
+	}
+}
