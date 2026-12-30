@@ -15,7 +15,6 @@
 
 <svelte:head>
 	<title>{data.project.title} — {profile.name}</title>
-	<meta name="description" content={data.project.summary} />
 </svelte:head>
 
 <div class="mx-auto max-w-4xl px-6 py-16 sm:px-10 lg:py-24">

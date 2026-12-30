@@ -4,6 +4,7 @@ export const profile = {
 	role: 'Software Engineer',
 	location: 'Porto, Portugal',
 	currentCompany: 'KWAN · Critical TechWorks',
+	siteUrl: 'https://my-portfolio.gustavoesromano.workers.dev',
 	github: 'https://github.com/romanogus',
 	linkedin: 'https://www.linkedin.com/in/gustavoesromano',
 	summary:
