@@ -8,4 +8,5 @@
   Cross-Origin-Resource-Policy: same-origin
 
 /og-image.png
+  ! Cross-Origin-Resource-Policy
   Cross-Origin-Resource-Policy: cross-origin
