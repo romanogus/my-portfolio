@@ -1,4 +1,6 @@
 node_modules/
 .svelte-kit/
+.cloudflare/
 .wrangler/
 .vscode/
+.DS_Store

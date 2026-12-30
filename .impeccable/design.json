@@ -1,0 +1,288 @@
+{
+	"schemaVersion": 2,
+	"generatedAt": "2026-12-30T14:05:00Z",
+	"title": "Design System: Gustavo Romano Portfolio",
+	"extensions": {
+		"colorMeta": {
+			"atlantic-sky": {
+				"role": "primary",
+				"displayName": "Atlantic Sky",
+				"canonical": "#38bdf8",
+				"tonalRamp": [
+					"#082f49",
+					"#0c4a6e",
+					"#075985",
+					"#0369a1",
+					"#0284c7",
+					"#38bdf8",
+					"#7dd3fc",
+					"#e0f2fe"
+				]
+			},
+			"atlantic-sky-soft": {
+				"role": "primary",
+				"displayName": "Atlantic Sky Soft",
+				"canonical": "#7dd3fc",
+				"tonalRamp": [
+					"#0c4a6e",
+					"#075985",
+					"#0369a1",
+					"#0284c7",
+					"#0ea5e9",
+					"#38bdf8",
+					"#7dd3fc",
+					"#f0f9ff"
+				]
+			},
+			"midnight-canvas": {
+				"role": "neutral",
+				"displayName": "Midnight Canvas",
+				"canonical": "#0b1120",
+				"tonalRamp": [
+					"#060a14",
+					"#0b1120",
+					"#111a2e",
+					"#1e293b",
+					"#334155",
+					"#64748b",
+					"#cbd5e1",
+					"#f1f5f9"
+				]
+			},
+			"slate-surface": {
+				"role": "neutral",
+				"displayName": "Slate Surface",
+				"canonical": "#111a2e",
+				"tonalRamp": [
+					"#0b1120",
+					"#111a2e",
+					"#19243d",
+					"#24324f",
+					"#3b4d70",
+					"#64748b",
+					"#cbd5e1",
+					"#f1f5f9"
+				]
+			},
+			"slate-hairline": {
+				"role": "neutral",
+				"displayName": "Slate Hairline",
+				"canonical": "#1e293b",
+				"tonalRamp": [
+					"#0f172a",
+					"#1e293b",
+					"#334155",
+					"#475569",
+					"#64748b",
+					"#94a3b8",
+					"#cbd5e1",
+					"#f1f5f9"
+				]
+			},
+			"chalk-ink": {
+				"role": "neutral",
+				"displayName": "Chalk Ink",
+				"canonical": "#f1f5f9",
+				"tonalRamp": [
+					"#0f172a",
+					"#1e293b",
+					"#334155",
+					"#64748b",
+					"#94a3b8",
+					"#cbd5e1",
+					"#e2e8f0",
+					"#f1f5f9"
+				]
+			},
+			"mist-body": {
+				"role": "neutral",
+				"displayName": "Mist Body",
+				"canonical": "#cbd5e1",
+				"tonalRamp": [
+					"#0f172a",
+					"#1e293b",
+					"#334155",
+					"#475569",
+					"#64748b",
+					"#94a3b8",
+					"#cbd5e1",
+					"#f8fafc"
+				]
+			},
+			"pewter-muted": {
+				"role": "neutral",
+				"displayName": "Pewter Muted",
+				"canonical": "#94a3b8",
+				"tonalRamp": [
+					"#0f172a",
+					"#1e293b",
+					"#334155",
+					"#475569",
+					"#64748b",
+					"#94a3b8",
+					"#cbd5e1",
+					"#f1f5f9"
+				]
+			}
+		},
+		"typographyMeta": {
+			"display": {
+				"displayName": "Display",
+				"purpose": "Single page h1 identity and archive header."
+			},
+			"section-heading": {
+				"displayName": "Section Heading",
+				"purpose": "Primary h2 landmarks across the homepage stream."
+			},
+			"subsection-heading": {
+				"displayName": "Subsection Heading",
+				"purpose": "Company names, project titles, and background subheadings."
+			},
+			"role-title": {
+				"displayName": "Role Title",
+				"purpose": "Nested role headings inside a company's career timeline."
+			},
+			"body": {
+				"displayName": "Body",
+				"purpose": "Primary editorial bio and introductory prose capped at 65ch."
+			},
+			"body-compact": {
+				"displayName": "Body Compact",
+				"purpose": "Career impact bullets and project summaries capped at 68ch."
+			},
+			"label": {
+				"displayName": "Label & Metadata",
+				"purpose": "Tabular dates, locations, stack pills, status badges, and footer copy."
+			}
+		},
+		"shadows": [
+			{
+				"name": "flat-none",
+				"value": "none",
+				"purpose": "Flat tonal layering via 1px hairlines and Slate Surface steps."
+			}
+		],
+		"motion": [
+			{
+				"name": "color-transition",
+				"value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+				"purpose": "Interactive link, button, and filter chip color/border transitions."
+			},
+			{
+				"name": "nav-indicator",
+				"value": "200ms cubic-bezier(0.4, 0, 0.2, 1)",
+				"purpose": "Desktop scrollspy hairline width expansion from 24px to 48px."
+			}
+		],
+		"breakpoints": [
+			{
+				"name": "sm",
+				"value": "640px"
+			},
+			{
+				"name": "lg",
+				"value": "1024px"
+			},
+			{
+				"name": "xl",
+				"value": "1280px"
+			}
+		]
+	},
+	"components": [
+		{
+			"name": "Primary Button",
+			"kind": "button",
+			"refersTo": "button-primary",
+			"description": "High-contrast primary CTA for connecting on LinkedIn.",
+			"html": "<a href=\"#\" class=\"ds-btn-primary\"><span>Connect on LinkedIn</span><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+			"css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px; border-radius: 8px; background: #38bdf8; color: #0b1120; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 150ms ease; } .ds-btn-primary:hover { background: #7dd3fc; } .ds-btn-primary:active { background: #38bdf8; } .ds-btn-primary:focus-visible { outline: 2px solid #38bdf8; outline-offset: 3px; } .ds-icon { width: 16px; height: 16px; flex-shrink: 0; }"
+		},
+		{
+			"name": "Secondary Surface Button",
+			"kind": "button",
+			"refersTo": "button-secondary",
+			"description": "Secondary surface button for GitHub profile or repository links.",
+			"html": "<a href=\"#\" class=\"ds-btn-secondary\"><span>View GitHub</span><svg class=\"ds-icon-muted\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+			"css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px; border-radius: 8px; background: #111a2e; color: #f1f5f9; border: 1px solid #1e293b; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: border-color 150ms ease; } .ds-btn-secondary:hover { border-color: #475569; } .ds-btn-secondary:active { border-color: #38bdf8; } .ds-btn-secondary:focus-visible { outline: 2px solid #38bdf8; outline-offset: 3px; } .ds-icon-muted { width: 16px; height: 16px; color: #94a3b8; flex-shrink: 0; }"
+		},
+		{
+			"name": "Project Category Filter Chips",
+			"kind": "chip",
+			"refersTo": "chip-filter",
+			"description": "Toggle chips for filtering the /projects/ archive by category.",
+			"html": "<div class=\"ds-chip-row\"><button type=\"button\" aria-pressed=\"true\" class=\"ds-chip ds-chip-active\">All</button><button type=\"button\" aria-pressed=\"false\" class=\"ds-chip\">Web</button><button type=\"button\" aria-pressed=\"false\" class=\"ds-chip\">Game Dev</button></div>",
+			"css": ".ds-chip-row { display: flex; gap: 8px; flex-wrap: wrap; } .ds-chip { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid #1e293b; background: #111a2e; color: #94a3b8; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease; } .ds-chip:hover { border-color: #475569; color: #f1f5f9; } .ds-chip:focus-visible { outline: 2px solid #38bdf8; outline-offset: 3px; } .ds-chip-active { border-color: #38bdf8; background: rgba(56, 189, 248, 0.1); color: #7dd3fc; } .ds-chip-active:hover { border-color: #38bdf8; color: #7dd3fc; }"
+		},
+		{
+			"name": "Stack Metadata Pill",
+			"kind": "chip",
+			"refersTo": "chip-stack",
+			"description": "Non-interactive technology label used across experience roles, projects, and skills.",
+			"html": "<div class=\"ds-pill-row\"><span class=\"ds-pill\">Angular</span><span class=\"ds-pill\">Microfrontends</span><span class=\"ds-pill\">Nx</span><span class=\"ds-pill\">AI Agents</span></div>",
+			"css": ".ds-pill-row { display: flex; flex-wrap: wrap; gap: 6px; } .ds-pill { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 6px; background: #111a2e; border: 1px solid #1e293b; color: #94a3b8; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 500; line-height: 1.4; }"
+		},
+		{
+			"name": "Desktop Scrollspy Navigation",
+			"kind": "nav",
+			"refersTo": "nav-desktop-link",
+			"description": "Left-sidebar vertical section links with expanding hairline active indicator.",
+			"html": "<nav class=\"ds-nav\"><a href=\"#about\" aria-current=\"location\" class=\"ds-nav-link ds-nav-active\"><span class=\"ds-nav-bar\"></span><span>About</span></a><a href=\"#experience\" class=\"ds-nav-link\"><span class=\"ds-nav-bar\"></span><span>Experience</span></a><a href=\"#projects\" class=\"ds-nav-link\"><span class=\"ds-nav-bar\"></span><span>Projects</span></a></nav>",
+			"css": ".ds-nav { display: flex; flex-direction: column; gap: 2px; font-family: Inter, system-ui, sans-serif; } .ds-nav-link { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 8px 0; color: #94a3b8; font-size: 14px; font-weight: 500; text-decoration: none; transition: color 150ms ease; } .ds-nav-bar { display: inline-block; height: 1px; width: 24px; background: #475569; transition: width 200ms ease, background-color 200ms ease; } .ds-nav-link:hover { color: #f1f5f9; } .ds-nav-link:hover .ds-nav-bar { width: 40px; background: #94a3b8; } .ds-nav-link:focus-visible { outline: 2px solid #38bdf8; outline-offset: 3px; border-radius: 4px; } .ds-nav-active { color: #f1f5f9; } .ds-nav-active .ds-nav-bar { width: 48px; background: #38bdf8; }"
+		},
+		{
+			"name": "Career Timeline Entry",
+			"kind": "custom",
+			"refersTo": "timeline-entry",
+			"description": "Signature hairline company header and nested vertical progression rail.",
+			"html": "<article class=\"ds-exp\"><header class=\"ds-exp-head\"><div class=\"ds-exp-title\"><span class=\"ds-exp-co\">KWAN</span><span class=\"ds-exp-client\">· Client: Critical TechWorks</span></div><span class=\"ds-exp-meta\">May 2026 – Present · Porto, Portugal</span></header><div class=\"ds-exp-rail\"><div class=\"ds-exp-role\"><span class=\"ds-exp-dot\"></span><div class=\"ds-exp-row\"><span class=\"ds-exp-role-name\">Frontend Software Engineer</span><span class=\"ds-exp-date\">May 2026 – Present</span></div><p class=\"ds-exp-copy\">Build and maintain Angular microfrontends and AI-driven PR review workflows.</p></div></div></article>",
+			"css": ".ds-exp { font-family: Inter, system-ui, sans-serif; color: #cbd5e1; max-width: 560px; } .ds-exp-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; padding-bottom: 12px; border-bottom: 1px solid #1e293b; margin-bottom: 24px; } .ds-exp-title { display: flex; align-items: baseline; gap: 8px; } .ds-exp-co { font-family: Poppins, system-ui, sans-serif; font-size: 18px; font-weight: 600; color: #f1f5f9; } .ds-exp-client { font-size: 14px; color: #94a3b8; } .ds-exp-meta { font-size: 13px; color: #94a3b8; font-variant-numeric: tabular-nums; } .ds-exp-rail { position: relative; margin-left: 6px; padding-left: 24px; border-left: 1px solid #1e293b; } .ds-exp-role { position: relative; } .ds-exp-dot { position: absolute; left: -30px; top: 5px; width: 12px; height: 12px; border-radius: 9999px; background: #38bdf8; border: 2px solid #0b1120; box-sizing: border-box; } .ds-exp-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 8px; } .ds-exp-role-name { font-family: Poppins, system-ui, sans-serif; font-size: 16px; font-weight: 500; color: #f1f5f9; } .ds-exp-date { font-size: 12px; font-weight: 500; color: #94a3b8; font-variant-numeric: tabular-nums; } .ds-exp-copy { margin: 0; font-size: 14px; line-height: 1.6; color: #cbd5e1; }"
+		}
+	],
+	"narrative": {
+		"northStar": "The Midnight Monograph",
+		"overview": "The portfolio is designed as a calm, authoritative dark editorial ledger where typography, vertical rhythm, and structural hairlines do the work that decorative boxes usually fake. A fixed left-hand identity rail anchors the visitor on desktop while the right-hand reading column unfolds career impact, personal projects, technical depth, and contact actions in a single, uncluttered editorial stream.\n\nEvery surface stays disciplined and low-noise so real engineering credentials and upcoming personal creations—such as Billy and original game development work—carry the spotlight. Generic SaaS-card boxes, neon glow gimmicks, and subjective dot-rating skill charts are explicitly rejected; on future dedicated project case-study pages (Billy, game devlogs), richer visual showcases and media frames are welcomed inside the same restrained midnight-slate editorial frame.",
+		"keyCharacteristics": [
+			"Deep midnight-slate canvas with flat tonal layering and crisp 1px structural hairlines instead of heavy shadows or card walls.",
+			"Cool Atlantic sky accent reserved strictly for active navigation, current-role markers, primary CTAs, and interactive focus/hover feedback.",
+			"Self-hosted Poppins display headings paired with Inter reading prose constrained to a comfortable 65–68 character measure.",
+			"Asymmetric desktop split-screen (`340px` sticky identity sidebar + fluid reading stream) adapting smoothly into a stacked mobile flow with a sticky 5-section jump bar."
+		],
+		"rules": [
+			{
+				"name": "The Single-Accent Discipline Rule",
+				"body": "Atlantic Sky (`#38bdf8`) appears only to signify active state, current status, focus, or primary action—never as decorative fills behind prose blocks or multi-color tag rainbows.",
+				"section": "colors"
+			},
+			{
+				"name": "The Flat Tonal Contrast Rule",
+				"body": "Distinguish content groups using 1px Slate Hairline (`#1e293b`) dividers, generous vertical spacing, and a single step up to Slate Surface (`#111a2e`) rather than wrapping every item in heavy cards.",
+				"section": "colors"
+			},
+			{
+				"name": "The Tabular Chronology Rule",
+				"body": "Every date range, year, and timeline period uses `font-variant-numeric: tabular-nums` so career timelines and project years align cleanly along the right edge.",
+				"section": "typography"
+			}
+		],
+		"dos": [
+			"Do keep typography self-hosted (`@fontsource/poppins`, `@fontsource/inter`) and all runtime assets first-party under strict hash-based CSP.",
+			"Do separate content blocks with `1px` Slate Hairline (`#1e293b`) dividers, generous spacing (`48px`–`96px`), and clean typographic hierarchy.",
+			"Do constrain reading prose to `65ch`–`68ch`, apply `tabular-nums` to all dates/years, and keep every interactive target at `>= 44px` height.",
+			"Do welcome richer visual showcases, screenshots, and media frames on future dedicated project case-study pages (Billy, game devlogs) while keeping the Midnight Canvas palette and typographic voice intact.",
+			"Do label unreleased personal projects honestly as `In Development` until real builds or screenshots are provided."
+		],
+		"donts": [
+			"Don't wrap every role, skill, or project in identical shadowed SaaS cards or nested bordered boxes.",
+			"Don't add neon glows, zero-offset colored halo rings, gradient display text, or eyebrow kickers above headings.",
+			"Don't reintroduce subjective skill rating bars or dot-rating charts (use grouped capability lists instead).",
+			"Don't introduce third-party fonts, analytics trackers, or `'unsafe-inline'` production CSP exceptions.",
+			"Don't allow horizontal overflow on narrow mobile viewports (`360px`–`390px`); always keep grid columns constrained with `min-width: 0`."
+		]
+	},
+	"designMdFingerprint": {
+		"algorithm": "sha256",
+		"normalization": "lf-v1",
+		"digest": "e2d73ab8053881de0cd8b33d69f2fa1d1233626451cd41ba7af7863c0f4587c0"
+	}
+}

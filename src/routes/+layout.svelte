@@ -1,18 +1,29 @@
 <script lang="ts">
-	import "../app.css";
-	import favicon from "$lib/assets/favicon.svg";
+	import '@fontsource/inter/400.css';
+	import '@fontsource/inter/500.css';
+	import '@fontsource/inter/600.css';
+	import '@fontsource/poppins/500.css';
+	import '@fontsource/poppins/600.css';
+	import '@fontsource/poppins/700.css';
+	import '../app.css';
+	import favicon from '#lib/assets/favicon.svg';
+	import { profile } from '#lib/data/profile.ts';
+
 	let { children } = $props();
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} />
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
-	<link
-		href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap&subset=latin"
-		rel="stylesheet"
-	/>
-	<title>Gustavo Romano - Software Engineer</title>
+	<link rel="icon" type="image/svg+xml" href={favicon} />
+	<meta name="theme-color" content="#0b1120" />
+	<meta name="description" content={profile.summary} />
+	<title>{profile.name} — {profile.role}</title>
 </svelte:head>
+
+<a
+	href="#main-content"
+	class="focus:bg-accent focus:text-canvas sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:px-4 focus:py-2 focus:text-sm focus:font-semibold"
+>
+	Skip to main content
+</a>
 
 {@render children()}

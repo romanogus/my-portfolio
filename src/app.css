@@ -1,14 +1,64 @@
 @import 'tailwindcss';
-@plugin '@tailwindcss/typography';
 
-*{
-  font-family: Inter, sans-serif
+@theme {
+	--font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+	--font-display: 'Poppins', ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+	--color-canvas: #0b1120;
+	--color-surface: #111a2e;
+	--color-hairline: #1e293b;
+	--color-ink: #f1f5f9;
+	--color-ink-body: #cbd5e1;
+	--color-ink-muted: #94a3b8;
+	--color-accent: #38bdf8;
+	--color-accent-soft: #7dd3fc;
 }
 
-body{
-  @apply bg-slate-900;
-}
+@layer base {
+	html {
+		color-scheme: dark;
+		scrollbar-gutter: stable;
+		scrollbar-color: #334155 var(--color-canvas);
+		scrollbar-width: thin;
+		font-family: var(--font-sans);
+	}
 
-h1,h2,h3,h4{
-  font-family: Poppins, sans-serif;
+	@media (prefers-reduced-motion: reduce) {
+		html {
+			scroll-behavior: auto;
+		}
+	}
+
+	body {
+		background-color: var(--color-canvas);
+		background-image: radial-gradient(
+			60rem 40rem at 15% 0%,
+			rgb(56 189 248 / 0.06),
+			transparent 70%
+		);
+		background-repeat: no-repeat;
+		color: var(--color-ink-body);
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+
+	::selection {
+		background-color: rgb(56 189 248 / 0.28);
+		color: var(--color-ink);
+	}
+
+	h1,
+	h2,
+	h3,
+	h4 {
+		font-family: var(--font-display);
+		color: var(--color-ink);
+		text-wrap: balance;
+	}
+
+	:where(a:any-link, button):focus-visible {
+		outline: 2px solid var(--color-accent);
+		outline-offset: 3px;
+		border-radius: 4px;
+	}
 }
