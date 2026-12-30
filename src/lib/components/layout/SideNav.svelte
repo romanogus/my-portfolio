@@ -1,5 +1,6 @@
 <script lang="ts">
 	import MapPin from '@lucide/svelte/icons/map-pin';
+	import { trackGitHubClick, trackLinkedInClick, trackSectionNavigate } from '#lib/analytics.ts';
 	import { profile } from '#lib/data/profile.ts';
 
 	export interface NavItem {
@@ -51,7 +52,10 @@
 						<a
 							href="#{item.id}"
 							aria-current={activeSection === item.id ? 'location' : undefined}
-							onclick={() => onSelect(item.id)}
+							onclick={() => {
+								onSelect(item.id);
+								trackSectionNavigate(item.id, 'sidebar');
+							}}
 							class="group inline-flex min-h-11 items-center gap-3 py-2 text-sm font-medium transition-colors {activeSection ===
 							item.id
 								? 'text-ink'
@@ -77,6 +81,7 @@
 			target="_blank"
 			rel="external noreferrer"
 			aria-label="GitHub profile"
+			onclick={() => trackGitHubClick('sidebar', profile.github)}
 			class="text-ink-muted hover:text-accent inline-flex min-h-11 items-center gap-2 text-sm transition-colors"
 		>
 			<svg class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -94,6 +99,7 @@
 			target="_blank"
 			rel="external noreferrer"
 			aria-label="LinkedIn profile"
+			onclick={() => trackLinkedInClick('sidebar', profile.linkedin)}
 			class="text-ink-muted hover:text-accent inline-flex min-h-11 items-center gap-2 text-sm transition-colors"
 		>
 			<svg class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

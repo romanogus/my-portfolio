@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { trackSectionNavigate } from '#lib/analytics.ts';
 	import Footer from '#lib/components/layout/Footer.svelte';
 	import SideNav from '#lib/components/layout/SideNav.svelte';
 	import About from '#lib/components/sections/About.svelte';
@@ -86,7 +87,10 @@
 							<a
 								href="#{item.id}"
 								aria-current={activeSection === item.id ? 'location' : undefined}
-								onclick={() => selectSection(item.id)}
+								onclick={() => {
+									selectSection(item.id);
+									trackSectionNavigate(item.id, 'mobile_nav');
+								}}
 								class="inline-flex min-h-11 items-center rounded-md px-2 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-3 sm:text-sm {activeSection ===
 								item.id
 									? 'text-accent'

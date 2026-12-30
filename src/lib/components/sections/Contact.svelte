@@ -1,5 +1,6 @@
 <script lang="ts">
 	import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
+	import { trackGitHubClick, trackLinkedInClick } from '#lib/analytics.ts';
 	import { profile } from '#lib/data/profile.ts';
 </script>
 
@@ -18,6 +19,7 @@
 			href={profile.linkedin}
 			target="_blank"
 			rel="external noreferrer"
+			onclick={() => trackLinkedInClick('contact', profile.linkedin)}
 			class="bg-accent text-canvas hover:bg-accent-soft inline-flex min-h-11 items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors"
 		>
 			<span>Connect on LinkedIn</span>
@@ -28,6 +30,7 @@
 			href={profile.github}
 			target="_blank"
 			rel="external noreferrer"
+			onclick={() => trackGitHubClick('contact', profile.github)}
 			class="bg-surface text-ink border-hairline inline-flex min-h-11 items-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors hover:border-slate-600"
 		>
 			<span>View GitHub</span>

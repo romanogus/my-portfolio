@@ -128,9 +128,9 @@ export const projects: ProjectEntry[] = [
 		role: 'Designer & Engineer',
 		platform: 'Web · Cloudflare Workers Static Assets',
 		summary:
-			'This site—designed as a calm dark editorial ledger ("The Midnight Monograph") with Svelte 5 runes, SvelteKit 3 static prerendering, Tailwind CSS v4, strict hash-based CSP, self-hosted fonts, and zero third-party runtime requests.',
+			'This site—designed as a calm dark editorial ledger ("The Midnight Monograph") with Svelte 5 runes, SvelteKit 3 static prerendering, Tailwind CSS v4, strict hash-based CSP, self-hosted fonts, and consent-gated GA4 analytics.',
 		overview: [
-			'Built to serve both engineering leaders reviewing enterprise frontend experience and peers exploring personal apps and game dev work, without bloated templates or third-party trackers.',
+			'Built to serve both engineering leaders reviewing enterprise frontend experience and peers exploring personal apps and game dev work, without bloated templates or intrusive ad trackers.',
 			'Every route is statically prerendered to Cloudflare Workers Assets with build-time AVIF/WebP image optimization, strict browser security headers, and typed data modules so publishing new work takes minutes.'
 		],
 		sections: [
@@ -145,8 +145,8 @@ export const projects: ProjectEntry[] = [
 			{
 				heading: 'Security & Accessibility Hardening',
 				points: [
-					'Zero third-party network requests at runtime: Poppins and Inter are self-hosted via Fontsource, and zero analytics or tracking scripts are loaded.',
-					'Strict SHA-256 hash-based Content Security Policy (no unsafe-inline in production) paired with Cloudflare _headers for frame-ancestors, COOP, CORP, Referrer-Policy, and Permissions-Policy.',
+					'Self-hosted Poppins and Inter fonts via Fontsource, paired with Google Consent Mode v2 (analytics denied by default until opted in via the cookie banner, with zero advertising trackers).',
+					'Strict SHA-256 hash-based Content Security Policy (no unsafe-inline in production) scoped to Google Tag Manager / GA4 endpoints, paired with Cloudflare _headers for frame-ancestors, COOP, CORP, Referrer-Policy, and Permissions-Policy.',
 					'WCAG AA+ contrast tokens, semantic landmarks, skip link, 44px minimum touch targets, and reduced-motion compliance.'
 				]
 			}

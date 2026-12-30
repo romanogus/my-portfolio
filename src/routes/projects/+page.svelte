@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import ArrowLeft from '@lucide/svelte/icons/arrow-left';
+	import { trackProjectFilter } from '#lib/analytics.ts';
 	import Footer from '#lib/components/layout/Footer.svelte';
 	import ProjectItem from '#lib/components/ui/ProjectItem.svelte';
 	import { profile } from '#lib/data/profile.ts';
@@ -43,7 +44,10 @@
 				<button
 					type="button"
 					aria-pressed={selectedFilter === filter}
-					onclick={() => (selectedFilter = filter)}
+					onclick={() => {
+						selectedFilter = filter;
+						trackProjectFilter(filter);
+					}}
 					class="min-h-11 cursor-pointer rounded-lg border px-3.5 py-2 text-sm font-medium transition-colors {selectedFilter ===
 					filter
 						? 'border-accent bg-accent/10 text-accent-soft'
@@ -57,7 +61,7 @@
 		<div class="mt-10">
 			{#if visibleProjects.length > 0}
 				{#each visibleProjects as project (project.slug)}
-					<ProjectItem {project} />
+					<ProjectItem {project} placement="projects_archive" />
 				{/each}
 			{:else}
 				<p class="border-hairline text-ink-muted border-t pt-6 text-sm">

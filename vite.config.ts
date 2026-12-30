@@ -7,6 +7,7 @@ import devtoolsJson from 'vite-plugin-devtools-json';
 import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
+	envPrefix: ['VITE_', 'PUBLIC_'],
 	plugins: [
 		tailwindcss(),
 		enhancedImages(),
@@ -19,11 +20,22 @@ export default defineConfig({
 				mode: 'hash',
 				directives: {
 					'default-src': ['none'],
-					'script-src': ['self'],
+					'script-src': ['self', 'https://www.googletagmanager.com'],
 					'style-src': ['self'],
 					'font-src': ['self'],
-					'img-src': ['self', 'data:'],
-					'connect-src': ['self'],
+					'img-src': [
+						'self',
+						'data:',
+						'https://*.google-analytics.com',
+						'https://*.googletagmanager.com'
+					],
+					'connect-src': [
+						'self',
+						'https://*.google-analytics.com',
+						'https://*.analytics.google.com',
+						'https://*.googletagmanager.com'
+					],
+					'frame-src': ['https://www.googletagmanager.com'],
 					'base-uri': ['none'],
 					'form-action': ['self'],
 					'object-src': ['none']

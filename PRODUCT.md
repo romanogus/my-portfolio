@@ -28,7 +28,7 @@ A **T-shaped Software Engineer** blending **deep enterprise frontend architectur
 ## Capabilities and Constraints
 
 - **Confirmed capabilities:** Single-page overview (`About`, `Experience`, `Personal Projects`, `Skills & Tooling`, `Contact`) with section scrollspy, direct GitHub and LinkedIn links, a filterable `/projects/` archive (`All`, `Apps`, `Game Dev`, `Web`), and dedicated statically prerendered `/projects/[slug]/` case-study pages.
-- **Privacy & security invariant:** Zero third-party tracking, analytics scripts, external runtime font/asset requests, or exposed plaintext email / `mailto:` links (preventing scraper spam). All fonts and media are self-hosted; strict hash-based CSP and Cloudflare security headers (`_headers`) are enforced.
+- **Privacy & security invariant:** Consent-gated Google Analytics 4 via Google Tag Manager (Google Consent Mode v2 denied by default, zero ad trackers, zero external runtime font/asset requests, no exposed plaintext email / `mailto:` links). All fonts and media are self-hosted; strict hash-based CSP and Cloudflare security headers (`_headers`) are enforced.
 - **Internationalization requirement (planned):** Architecture and copy structure must remain clean for future bilingual **English + Portuguese** support (exact routing/switcher strategy undecided).
 - **Undecided facts:** Public release URLs and devlog cadence for Billy and Castle Stand once ready for external launch.
 
@@ -51,7 +51,7 @@ A **T-shaped Software Engineer** blending **deep enterprise frontend architectur
 ## Product Principles
 
 1. **Substance over spectacle:** Every section earns its place through real career impact, honest project status, or immediate utility.
-2. **Privacy-first & self-contained:** Never introduce third-party trackers, external font CDNs, or weakened CSP rules.
+2. **Privacy-first & self-contained:** Keep analytics strictly consent-gated via Google Consent Mode v2 (no ad trackers), keep fonts self-hosted, and preserve hash-based CSP without `'unsafe-inline'`.
 3. **Built to grow with the builder:** Keep projects, experience, and future bilingual content cleanly separated from UI presentation so publishing new work stays effortless.
 4. **Accessible & fast everywhere:** Maintain keyboard navigability, WCAG AA+ contrast, 44px touch targets, and static-speed delivery across desktop and mobile.
 

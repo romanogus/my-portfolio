@@ -30,7 +30,7 @@
 
 	<div>
 		{#each featuredProjects as project (project.slug)}
-			<ProjectItem {project} />
+			<ProjectItem {project} placement="home_featured" />
 		{/each}
 	</div>
 </section>

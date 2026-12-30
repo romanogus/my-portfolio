@@ -8,6 +8,11 @@ declare global {
 		// interface PageState {}
 		// interface Platform {}
 	}
+
+	interface ImportMetaEnv {
+		readonly PUBLIC_GTM_ID?: string;
+		readonly PUBLIC_GA_ID?: string;
+	}
 }
 
 export {};

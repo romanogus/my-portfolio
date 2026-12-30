@@ -3,6 +3,7 @@
 	import ArrowLeft from '@lucide/svelte/icons/arrow-left';
 	import ArrowRight from '@lucide/svelte/icons/arrow-right';
 	import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
+	import { trackGitHubClick, trackProjectLiveClick, trackProjectSelect } from '#lib/analytics.ts';
 	import Footer from '#lib/components/layout/Footer.svelte';
 	import ProjectIcon from '#lib/components/ui/ProjectIcon.svelte';
 	import ProjectMedia from '#lib/components/ui/ProjectMedia.svelte';
@@ -89,6 +90,8 @@
 							href={data.project.liveUrl}
 							target="_blank"
 							rel="external noreferrer"
+							onclick={() =>
+								trackProjectLiveClick('project_detail', data.project.slug, data.project.liveUrl!)}
 							class="bg-accent text-canvas hover:bg-accent-soft inline-flex min-h-11 items-center gap-1.5 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors"
 						>
 							<span>Open live project</span>
@@ -100,6 +103,8 @@
 							href={data.project.repoUrl}
 							target="_blank"
 							rel="external noreferrer"
+							onclick={() =>
+								trackGitHubClick('project_detail', data.project.repoUrl!, data.project.slug)}
 							class="bg-surface text-ink border-hairline inline-flex min-h-11 items-center gap-1.5 rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors hover:border-slate-600"
 						>
 							<span>View source on GitHub</span>
@@ -173,6 +178,12 @@
 				{#if data.prevProject}
 					<a
 						href={resolve('/projects/[slug]', { slug: data.prevProject.slug })}
+						onclick={() =>
+							trackProjectSelect(
+								'adjacent_nav',
+								data.prevProject!.slug,
+								data.prevProject!.category
+							)}
 						class="group inline-flex min-h-11 flex-col items-start gap-1 text-left"
 					>
 						<span class="text-ink-muted inline-flex items-center gap-1.5 text-xs">
@@ -190,6 +201,12 @@
 				{#if data.nextProject}
 					<a
 						href={resolve('/projects/[slug]', { slug: data.nextProject.slug })}
+						onclick={() =>
+							trackProjectSelect(
+								'adjacent_nav',
+								data.nextProject!.slug,
+								data.nextProject!.category
+							)}
 						class="group inline-flex min-h-11 flex-col items-start gap-1 sm:items-end"
 					>
 						<span class="text-ink-muted inline-flex items-center gap-1.5 text-xs">

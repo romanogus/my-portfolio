@@ -4,3 +4,6 @@ node_modules/
 .wrangler/
 .vscode/
 .DS_Store
+.env
+.env.*
+!.env.example
